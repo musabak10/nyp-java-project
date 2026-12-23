@@ -1,0 +1,11 @@
+# Saved data (ids and passwords) and personal notes
+*.txt
+data/
+
+# Build output
+out/
+*.class
+
+# Personal IntelliJ settings
+workspace.xml
+shelf/
