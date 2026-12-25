@@ -2,6 +2,7 @@ package obs_project;
 
 import java.time.LocalDateTime;
 
+// AI: Claude Code (Opus 5.6) [fields, constructor and getters/setters] — reviewed by <name>, 23.12.2026 — equals, hashCode and toString were removed
 public class Enrollment {
     private final String enrollmentID;
     private final Student student;
@@ -42,7 +43,7 @@ public class Enrollment {
         this.status = status;
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public LetterGrade getGrade() {
         return grade;
     }

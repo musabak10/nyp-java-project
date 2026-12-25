@@ -4,7 +4,7 @@ import javax.security.auth.login.LoginException;
 import java.util.HashMap;
 import java.util.Map;
 
-// AI: Claude Code (Opus 5.6) - except login
+// AI: Claude Code (Opus 5.6) [except login] — reviewed by <name>, 23.12.2026 — id was changed to String, login was written by the group
 public class LoginManager {
     private final Map<String, Person> users;
 

@@ -26,7 +26,7 @@ import java.awt.geom.Path2D;
 import java.awt.geom.RoundRectangle2D;
 import java.util.function.Function;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — orange was changed to navy, the repaint error of the combo box arrow was fixed
 // The colors and the rounded components that every screen shares.
 public class Ui {
     public static final Color NAVY = new Color(0x3F5C9A);

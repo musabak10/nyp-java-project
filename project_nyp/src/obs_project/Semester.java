@@ -2,6 +2,7 @@ package obs_project;
 
 import java.time.LocalDateTime;
 
+// AI: Claude Code (Opus 5.6) [fields, constructor and getters/setters] — reviewed by <name>, 23.12.2026 — equals, hashCode and toString were removed
 public class Semester {
     private String name;
     private LocalDateTime registrationStart;
@@ -17,7 +18,7 @@ public class Semester {
         return name;
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public void setName(String name) {
         this.name = name;
     }

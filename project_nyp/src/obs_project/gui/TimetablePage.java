@@ -21,7 +21,7 @@ import java.awt.Graphics2D;
 import java.time.LocalTime;
 import java.util.ArrayList;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Weekly grid: the active enrollments of a student or the sections of an academician.
 public class TimetablePage extends Page {
     private static final Color[] COLORS = {new Color(0xDCE8FB), new Color(0xDDF2E6), new Color(0xFCE9D4), new Color(0xE9E1F8), new Color(0xD8F0F3)};

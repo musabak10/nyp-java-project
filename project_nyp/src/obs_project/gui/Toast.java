@@ -18,7 +18,7 @@ import java.awt.Graphics2D;
 import java.awt.event.MouseAdapter;
 import java.awt.event.MouseEvent;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // A soft message that appears at the top of the window and disappears by itself.
 public class Toast extends JComponent {
     private static final Color ERROR_BACKGROUND = new Color(0xFBDEDC);

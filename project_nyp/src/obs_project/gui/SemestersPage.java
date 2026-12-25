@@ -8,7 +8,7 @@ import javax.swing.JTextField;
 import java.awt.BorderLayout;
 import java.time.LocalDateTime;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — registration times were moved to RegistrationPage, renaming was added
 // Adds, renames and ends semesters. The registration times are set on the registration page.
 public class SemestersPage extends Page {
     private final SoftTable<Semester> table = new SoftTable<>(new String[]{"Semester", "Sections", "Registration"},

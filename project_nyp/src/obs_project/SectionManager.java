@@ -25,7 +25,7 @@ public class SectionManager {
         return semesters;
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the list of departments was added
     public ArrayList<Course> getCourses() {
         return courses;
     }
@@ -42,6 +42,7 @@ public class SectionManager {
         sections.add(new Section(sectionId,sectionCourse,instructor,quota,null,semester));
     }
 
+    // AI: Claude Code (Opus 5.6) [written by the group, the AI fixed the room check] — reviewed by <name>, 23.12.2026 — no changes so far
     public boolean updateSection(String sectionId, Course sectionCourse, Academician instructor, int quota, Classroom sectionClassroom, Semester semester) {
         Section section = searchSection(sectionId);
         if(section != null) {
@@ -75,13 +76,14 @@ public class SectionManager {
         Section section = searchSection(sectionId);
         if(section != null) {
             sections.remove(section);
-            section.setInstructor(null); // AI: Claude Code (Opus 5.6) - also leaves the instructor's list
+            section.setInstructor(null); // AI: Claude Code (Opus 5.6) [also leaves the instructor's list] — reviewed by <name>, 23.12.2026 — no changes so far
             return true;
         }else {
             return false;
         }
     }
 
+    // AI: Claude Code (Opus 5.6) [written by the group, fixed by the AI] — reviewed by <name>, 23.12.2026 — no changes so far
     public boolean isClassroomSuitable(Section section) {
         if(section.getSectionClassroom() == null) {
             return true;
@@ -102,6 +104,7 @@ public class SectionManager {
         return true;
     }
 
+    // AI: Claude Code (Opus 5.6) [written by the group, fixed by the AI] — reviewed by <name>, 23.12.2026 — no changes so far
     public boolean assignClassroom(Section section,Classroom classroom) {
         Classroom oldClassroom = section.getSectionClassroom();
         section.setSectionClassroom(classroom);

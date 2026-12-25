@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
+// AI: Claude Code (Opus 5.6) [fields, constructor and getters/setters] — reviewed by <name>, 23.12.2026 — equals, hashCode and toString were removed, completedCourses was changed from a list to a Map
 public class Student extends Person {
     private int year;
     private final Map<Course, LetterGrade> completedCourses;
@@ -20,7 +21,7 @@ public class Student extends Person {
         this.department = "";
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public String getDepartment() {
         return department;
     }
@@ -45,7 +46,7 @@ public class Student extends Person {
         return currentEnrollments;
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public Enrollment findActiveEnrollment(Section section) {
         for (Enrollment enrollment : currentEnrollments) {
             if (enrollment.getSection() == section && enrollment.getStatus() == EnrollmentStatus.ACTIVE) {

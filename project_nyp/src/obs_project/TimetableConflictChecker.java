@@ -1,6 +1,6 @@
 package obs_project;
 
-// AI: Claude Code (Opus 5.6) - overlaps was made public static by the group
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — overlaps was made public static
 public class TimetableConflictChecker {
     // Sections of different semesters never conflict.
     public boolean hasConflict(Section first, Section second) {

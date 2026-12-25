@@ -10,7 +10,7 @@ import java.awt.geom.Ellipse2D;
 import java.awt.geom.Line2D;
 import java.awt.image.BufferedImage;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Draws the ten-pointed star emblem of Yildiz Technical University.
 public class UniversityLogo {
     private static final Color NAVY = new Color(0x1F2A5A);

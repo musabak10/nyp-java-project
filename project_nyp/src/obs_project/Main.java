@@ -7,6 +7,7 @@ import javax.swing.JOptionPane;
 import javax.swing.SwingUtilities;
 import java.io.IOException;
 
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the files are loaded at the start and the GUI is opened
 public class Main {
     public static void main(String[] args) {
         LoginManager loginManager = new LoginManager();
@@ -15,7 +16,7 @@ public class Main {
                 new PrerequisiteChecker(), new TimetableConflictChecker());
 
         FileManager fileManager = new FileManager("data", loginManager, sectionManager, enrollmentManager);
-        // AI: Claude Code (Opus 5.6)
+        // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
         try {
             fileManager.loadAll();
         } catch (IOException | RuntimeException e) {

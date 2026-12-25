@@ -19,7 +19,7 @@ import java.awt.Graphics;
 import java.awt.Graphics2D;
 import java.awt.GridLayout;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Scenario 1: shows what happens with and without the lock. The real data is not used.
 public class SimulationPage extends Page {
     private static final int REPEAT_COUNT = 10;

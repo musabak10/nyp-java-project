@@ -8,7 +8,7 @@ import java.awt.Dimension;
 import java.awt.GraphicsEnvironment;
 import java.awt.Rectangle;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the window is never larger than the screen
 // The only window of the program. It shows the login screen or the home screen.
 public class MainFrame extends JFrame {
     private final AppContext app;

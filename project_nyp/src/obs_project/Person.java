@@ -1,6 +1,6 @@
 package obs_project;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — id was changed to String
 public abstract class Person {
     protected final String id;
     protected String name;

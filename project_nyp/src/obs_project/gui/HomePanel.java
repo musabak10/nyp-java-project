@@ -21,7 +21,7 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.function.Supplier;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — locked pages were hidden completely
 // The screen after login. The design is the same for every role, but the menu has only the pages the role can use.
 public class HomePanel extends CampusPanel {
     private final Person user;

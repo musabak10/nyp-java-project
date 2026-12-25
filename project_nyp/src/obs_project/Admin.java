@@ -4,6 +4,7 @@ import java.time.LocalDateTime;
 import java.util.ArrayList;
 import java.util.Random;
 
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — name and surname were removed from the constructor
 public class Admin extends Person {
     private final LoginManager loginManager;
     private final SectionManager sectionManager;
@@ -36,7 +37,7 @@ public class Admin extends Person {
         addUser(academician);
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public String createStudentId() {
         return createId("S");
     }
@@ -286,7 +287,7 @@ public class Admin extends Person {
         sectionManager.getSemesters().add(semester);
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public void renameSemester(Semester semester, String newName) {
         requireText(newName, "Semester name");
         for (Semester other : sectionManager.getSemesters()) {
@@ -305,7 +306,7 @@ public class Admin extends Person {
         semester.setRegistrationEnd(end);
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public void endSemester(Semester semester) {
         enrollmentManager.endSemester(semester);
     }
@@ -376,7 +377,7 @@ public class Admin extends Person {
         loginManager.getUsers().put(person.getId(), person);
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the grade is kept in the enrollment instead of completedCourses
     // The grade is kept in the enrollment and moved to completedCourses when the semester ends.
     public void setGrade(Student student, Section section, LetterGrade grade) {
         Enrollment enrollment = student.findActiveEnrollment(section);

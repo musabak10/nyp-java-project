@@ -11,7 +11,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 25.12.2026 — grades of enrollments, departments and minimum years are saved too
 // Every line of a file is one record and its fields are separated by ';'.
 public class FileManager {
     private static final String SEPARATOR = ";";
@@ -41,6 +41,7 @@ public class FileManager {
             saveGrades();
             saveEnrollments();
             saveDepartments();
+            saveMinYears();
         }
     }
 
@@ -62,6 +63,7 @@ public class FileManager {
         Map<String, Classroom> classrooms = loadClassrooms();
         Map<String, Course> courses = loadCourses();
         loadDepartments(courses);
+        loadMinYears(courses);
         loadSections(courses, classrooms, semesters);
         loadGrades(courses);
         loadEnrollments();
@@ -367,6 +369,26 @@ public class FileManager {
             } else {
                 findStudent(fields[1]).setDepartment(fields[2]);
             }
+        }
+    }
+
+    // minyears.txt -> courseCode;minYear (only the courses that have a year rule)
+    private void saveMinYears() throws IOException {
+        List<String> lines = new ArrayList<>();
+        for (Course course : sectionManager.getCourses()) {
+            if (course.getMinYear() > 0) {
+                lines.add(toLine(course.getCourseCode(), String.valueOf(course.getMinYear())));
+            }
+        }
+        write("minyears.txt", lines);
+    }
+
+    private void loadMinYears(Map<String, Course> courses) throws IOException {
+        if (!Files.exists(folder.resolve("minyears.txt"))) {
+            return; // saved before the year rule was added
+        }
+        for (String[] fields : read("minyears.txt")) {
+            find(courses, fields[0], "course").setMinYear(Integer.parseInt(fields[1]));
         }
     }
 

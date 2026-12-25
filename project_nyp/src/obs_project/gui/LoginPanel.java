@@ -19,7 +19,7 @@ import java.awt.geom.Ellipse2D;
 import java.awt.geom.RoundRectangle2D;
 import java.util.function.Consumer;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the user icon was replaced with the university logo, orange was changed to navy
 public class LoginPanel extends CampusPanel {
     private static final int CARD_WIDTH = 316;
     private static final int CARD_HEIGHT = 366;

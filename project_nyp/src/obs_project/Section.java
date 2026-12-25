@@ -2,6 +2,7 @@ package obs_project;
 
 import java.util.ArrayList;
 
+// AI: Claude Code (Opus 5.6) [fields, constructor and getters/setters] — reviewed by <name>, 23.12.2026 — equals, hashCode and toString were removed, instructorName was replaced with an Academician
 public class Section {
     private String sectionId;
     private Course sectionCourse;
@@ -44,7 +45,7 @@ public class Section {
         this.sectionCourse = sectionCourse;
     }
 
-    // AI: Claude Code (Opus 5.6)
+    // AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
     public Academician getInstructor() {
         return instructor;
     }

@@ -16,7 +16,7 @@ import java.awt.geom.Rectangle2D;
 import java.awt.geom.RoundRectangle2D;
 import java.awt.image.BufferedImage;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Draws the Davutpasa Barracks (YTU Davutpasa Campus) with Java2D, so no image file is needed.
 public class CampusPanel extends JPanel {
     // The scene is drawn in this size and scaled to cover the panel.

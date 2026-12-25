@@ -3,15 +3,22 @@ package obs_project;
 import java.time.LocalDateTime;
 import java.util.Map;
 
-// AI: Claude Code (Opus 5.6) - except calculateCreditLimit
+// AI: Claude Code (Opus 5.6) [except calculateCreditLimit] — reviewed by <name>, 25.12.2026 — the minimum year rule was added
 public class PrerequisiteChecker {
     public boolean prequisiteCheck(Student student, Section section) {
-        return isRegistrationOpen(section.getSemester()) && hasPassedPrerequisites(student, section.getSectionCourse()) && isWithinCreditLimit(student, section);
+        return isRegistrationOpen(section.getSemester()) && meetsYearRule(student, section.getSectionCourse()) && hasPassedPrerequisites(student, section.getSectionCourse()) && isWithinCreditLimit(student, section);
     }
 
     public boolean isRegistrationOpen(Semester semester) {
         LocalDateTime now = LocalDateTime.now();
         return !now.isBefore(semester.getRegistrationStart()) && !now.isAfter(semester.getRegistrationEnd());
+    }
+
+
+    // A course without a minimum year is open to every year.
+    // AI: Claude Code (Opus 5.6) [the rule was decided by the group] — reviewed by <name>, 25.12.2026 — no changes so far
+    public boolean meetsYearRule(Student student, Course course) {
+        return course.getMinYear() == 0 || student.getYear() >= course.getMinYear();
     }
 
     public boolean hasPassedPrerequisites(Student student, Course course) {
@@ -37,7 +44,6 @@ public class PrerequisiteChecker {
         }
     }
 
-    // Only active enrollments of the given semester count towards the limit.
     private int calculateCurrentCredits(Student student, Semester semester) {
         int total = 0;
         for (Enrollment enrollment : student.getCurrentEnrollments()) {
@@ -49,7 +55,6 @@ public class PrerequisiteChecker {
         return total;
     }
 
-    // DD and above is a passing grade, FD and FF are not.
     private boolean hasPassed(Student student, Course course) {
         for (Map.Entry<Course, LetterGrade> entry : student.getCompletedCourses().entrySet()) {
             if (entry.getKey().getCourseCode().equals(course.getCourseCode()) && entry.getValue().getCoefficient() >= LetterGrade.DD.getCoefficient()) {

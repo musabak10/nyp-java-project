@@ -25,7 +25,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — only the buttons of the role are shown, semester tabs, passed courses and department editing were added
 // Course search. Students enroll and drop here, the admin edits the sections in the same page.
 public class SectionsPage extends Page {
     private final JTextField codeField = Ui.textField(9);

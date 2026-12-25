@@ -19,7 +19,7 @@ import java.awt.Insets;
 import java.awt.event.KeyEvent;
 import java.util.function.BooleanSupplier;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Rounded pop-up form. It stays open when saving fails, so the user can correct the values.
 public class FormDialog extends JDialog {
     private final JPanel fields;

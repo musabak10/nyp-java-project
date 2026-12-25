@@ -2,7 +2,7 @@ package obs_project;
 
 import java.time.LocalTime;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 22.12.2026 — equals, hashCode and toString were removed, hours were changed to LocalTime
 public class TimeSlot {
     private final Day day;
     private final LocalTime startHour;

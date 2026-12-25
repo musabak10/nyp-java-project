@@ -10,7 +10,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.function.Consumer;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the second report waits in a queue instead of being ignored
 public class ReportGenerator {
     // A classroom is open 5 days a week, 09:00 - 18:00.
     private static final int WEEKLY_OPEN_MINUTES = 5 * 9 * 60;

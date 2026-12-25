@@ -19,7 +19,7 @@ import java.text.Normalizer;
 import java.util.ArrayList;
 import java.util.Locale;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — department and course result texts were added
 // One page of the main screen. The same page is used by several roles, but it shows only the actions of the role.
 public abstract class Page extends JPanel {
     protected final AppContext app;

@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — the grade box shows the grade of the selected student, current courses are listed too
 // A student sees the own grades; an academician and the admin enter grades.
 public class GradesPage extends Page {
     // One line of the student's list.

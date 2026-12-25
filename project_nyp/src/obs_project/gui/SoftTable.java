@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // A table that shows objects; the row function gives the texts of one object.
 public class SoftTable<T> extends JScrollPane {
     private final ArrayList<T> items = new ArrayList<>();

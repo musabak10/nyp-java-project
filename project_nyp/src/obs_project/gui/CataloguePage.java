@@ -19,10 +19,11 @@ import java.awt.Font;
 import java.awt.GridLayout;
 import java.util.ArrayList;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 25.12.2026 — departments, editing of classrooms and the minimum year were added
 public class CataloguePage extends Page {
-    private final SoftTable<Course> courseTable = new SoftTable<>(new String[]{"Code", "Title", "Credits", "Department", "Prerequisites"}, new int[]{75, 165, 50, 130, 90},
-            course -> new Object[]{course.getCourseCode(), course.getTitle(), course.getCredits(), departmentText(course), prerequisiteText(course)});
+    private final SoftTable<Course> courseTable = new SoftTable<>(new String[]{"Code", "Title", "Credits", "Min year", "Department", "Prerequisites"}, new int[]{75, 150, 50, 60, 115, 85},
+            course -> new Object[]{course.getCourseCode(), course.getTitle(), course.getCredits(),
+                    course.getMinYear() == 0 ? "-" : course.getMinYear(), departmentText(course), prerequisiteText(course)});
     private final SoftTable<Classroom> roomTable = new SoftTable<>(new String[]{"Room", "Capacity", "Building"}, new int[]{80, 70, 130},
             room -> new Object[]{room.getRoomId(), room.getCapacity(), room.getBuilding()});
 
@@ -180,18 +181,28 @@ public class CataloguePage extends Page {
         dialog.addRow("Credits", creditsField);
         JComboBox<String> departmentBox = Ui.departmentBox(app.getSectionManager().getDepartments(), "Common (every department)", course == null ? "" : course.getDepartment());
         dialog.addRow("Department", departmentBox);
+        JComboBox<Integer> minYearBox = Ui.comboBox(String::valueOf, "No year rule");
+        minYearBox.addItem(null);
+        for (int year = 1; year <= 4; year++) {
+            minYearBox.addItem(year);
+        }
+        minYearBox.setSelectedItem(course == null || course.getMinYear() == 0 ? null : course.getMinYear());
+        dialog.addRow("Minimum year", minYearBox);
         dialog.addRow("Prerequisites", scroll);
         dialog.open("Save", () -> change(dialog, "Course saved", () -> {
             int credits = parseNumber(creditsField.getText(), "Credits");
             String department = (String) departmentBox.getSelectedItem();
+            int minYear = minYearBox.getSelectedItem() == null ? 0 : (Integer) minYearBox.getSelectedItem();
             ArrayList<Course> prerequisites = new ArrayList<>(prerequisiteList.getSelectedValuesList());
             if (course == null) {
                 Course newCourse = new Course(codeField.getText().trim(), titleField.getText().trim(), credits);
                 newCourse.getPrerequisites().addAll(prerequisites);
                 newCourse.setDepartment(department);
+                newCourse.setMinYear(minYear);
                 admin().addCourse(newCourse);
             } else {
                 admin().updateCourse(course, titleField.getText().trim(), credits, prerequisites, department);
+                course.setMinYear(minYear); // set last, so nothing changes if the other values are wrong
             }
         }));
     }

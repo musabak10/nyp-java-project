@@ -22,7 +22,7 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Consumer;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // The registered students. The admin sees everybody and sets the registration times here,
 // an academician sees only the students of the own sections.
 public class RegistrationPage extends Page {

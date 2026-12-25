@@ -1,6 +1,6 @@
 package obs_project;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — equals, hashCode and toString were removed
 public class Classroom {
     private final String roomId;
     private int capacity;

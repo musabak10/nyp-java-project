@@ -9,7 +9,7 @@ import obs_project.SectionManager;
 import java.awt.Component;
 import java.io.IOException;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // The managers that every screen uses. Every change goes through execute, so it is always saved.
 public class AppContext {
     private final LoginManager loginManager;

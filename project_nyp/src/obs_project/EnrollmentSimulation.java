@@ -6,7 +6,7 @@ import java.util.Random;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.atomic.AtomicInteger;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Scenario 1: every student tries to enroll in a random section on its own thread.
 // It uses its own students and sections, so the real data and the files are never changed.
 public class EnrollmentSimulation {

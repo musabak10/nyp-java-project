@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Diagram>
+  <ID>JAVA</ID>
+  <OriginalElement>obs_project.Person</OriginalElement>
+  <nodes>
+    <node x="0.0" y="0.0">obs_project.Academician</node>
+    <node x="700.0" y="0.0">obs_project.Admin</node>
+    <node x="1400.0" y="0.0">obs_project.Classroom</node>
+    <node x="2100.0" y="0.0">obs_project.Course</node>
+    <node x="2800.0" y="0.0">obs_project.Day</node>
+    <node x="3500.0" y="0.0">obs_project.Enrollment</node>
+    <node x="0.0" y="700.0">obs_project.EnrollmentManager</node>
+    <node x="700.0" y="700.0">obs_project.EnrollmentSimulation</node>
+    <node x="1400.0" y="700.0">obs_project.EnrollmentStatus</node>
+    <node x="2100.0" y="700.0">obs_project.FileManager</node>
+    <node x="2800.0" y="700.0">obs_project.GpaCalculator</node>
+    <node x="3500.0" y="700.0">obs_project.LetterGrade</node>
+    <node x="0.0" y="1400.0">obs_project.LoginManager</node>
+    <node x="700.0" y="1400.0">obs_project.Main</node>
+    <node x="1400.0" y="1400.0">obs_project.Person</node>
+    <node x="2100.0" y="1400.0">obs_project.PrerequisiteChecker</node>
+    <node x="2800.0" y="1400.0">obs_project.ReportGenerator</node>
+    <node x="3500.0" y="1400.0">obs_project.Section</node>
+    <node x="0.0" y="2100.0">obs_project.SectionManager</node>
+    <node x="700.0" y="2100.0">obs_project.Semester</node>
+    <node x="1400.0" y="2100.0">obs_project.Student</node>
+    <node x="2100.0" y="2100.0">obs_project.TimeSlot</node>
+    <node x="2800.0" y="2100.0">obs_project.TimetableConflictChecker</node>
+    <node x="3500.0" y="2100.0">obs_project.Transcript</node>
+  </nodes>
+  <notes />
+  <edges />
+  <settings layout="Hierarchic" zoom="0.2" showDependencies="true" x="2000.0" y="1500.0" />
+  <SelectedNodes />
+  <Categories>
+    <Category>Constructors</Category>
+    <Category>Fields</Category>
+    <Category>Methods</Category>
+  </Categories>
+  <SCOPE>All</SCOPE>
+  <VISIBILITY>private</VISIBILITY>
+</Diagram>

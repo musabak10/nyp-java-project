@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Map;
 import java.util.UUID;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 25.12.2026 — the end of a semester was added, finished courses move to completedCourses
 // Every public method that changes an enrollment is synchronized on this object. Checking the rules
 // and increasing enrolledCount must be one step, otherwise two students can take the same last seat.
 public class EnrollmentManager {
@@ -169,6 +169,9 @@ public class EnrollmentManager {
         }
         if (isAlreadyEnrolled(student, section)) {
             throw new IllegalStateException("The student is already enrolled in this course!");
+        }
+        if (!prerequisiteCheck.meetsYearRule(student, section.getSectionCourse())) {
+            throw new IllegalStateException("This course is only for year " + section.getSectionCourse().getMinYear() + " and above!");
         }
         if (!prerequisiteCheck.hasPassedPrerequisites(student, section.getSectionCourse())) {
             throw new IllegalStateException("The prerequisites of this course are not completed!");

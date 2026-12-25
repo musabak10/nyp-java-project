@@ -10,7 +10,7 @@ import javax.swing.SwingUtilities;
 import java.awt.BorderLayout;
 import java.awt.Font;
 
-// AI: Claude Code (Opus 5.6)
+// AI: Claude Code (Opus 5.6) — reviewed by <name>, 23.12.2026 — no changes so far
 // Scenario 2: the report is prepared on the ReportGenerator thread, so the window never freezes.
 public class ReportsPage extends Page {
     private final JTextArea reportArea = new JTextArea();
